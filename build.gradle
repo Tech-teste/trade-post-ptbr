@@ -1,0 +1,12 @@
+plugins { id 'java'; id 'net.neoforged.moddev' version '2.0.148' }
+version = '0.2.0-beta.6'
+group = 'com.alfabikes.tradepostptbr'
+base { archivesName = 'tradepostptbr-neoforge-1.21.1' }
+java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
+neoForge { version = '21.1.265' }
+// The addon only contains translations and a NeoForge entrypoint. The original
+// Trade Post is a runtime dependency declared in neoforge.mods.toml.
+tasks.named('jar') {
+    from('LICENSE')
+    from('COPYING.GPLv3')
+}
